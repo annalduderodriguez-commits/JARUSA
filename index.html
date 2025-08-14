@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>JARUSA</title>
+<link rel="stylesheet" href="index.css">
+
+</head>
+<body>
+
+<header>Bienvenidos a Jarusa</header>
+
+<nav>
+  <button onclick="mostrarSeccion('quienes')">Que es Jarusa</button>
+  <button onclick="mostrarSeccion('catalogo')">Catálogo</button>
+  <button onclick="window.open('https://wa.me/51901692043', '_blank')">WhatsApp</button>
+  <button onclick="window.open('https://www.tiktok.com/@d_miila', '_blank')">TikTok</button>
+  <button onclick="mostrarSeccion('delivery')">Delivery</button>
+</nav>
+
+<main>
+  <section id="quienes" class="hidden">
+    <h2>Jarusa es ...</h2>
+    <p>Una marca peruana de maquillaje conocida por sus productos de alta calidad y precios accesibles, especialmente populares en TikTok. La marca se destaca por su enfoque en el maquillaje viral, auténtico y sin reglas, dirigido a mujeres jóvenes que buscan expresar su estilo.</p>
+  </section>
+
+  <section id="catalogo" class="hidden">
+    <h2>Catálogo</h2>
+    <ul>
+      <li>Producto 1 - Descripción</li>
+      <li>Producto 2 - Descripción</li>
+      <li>Producto 3 - Descripción</li>
+    </ul>
+  </section>
+
+  <section id="delivery" class="hidden">
+    <h2>Delivery - Elige tu distrito</h2>
+    <div id="delivery-options">
+      <select id="distrito-select">
+        <option value="">-- Selecciona un distrito --</option>
+        <option value="Miraflores">Miraflores</option>
+        <option value="San Isidro">San Isidro</option>
+        <option value="Barranco">Barranco</option>
+        <option value="Surco">Surco</option>
+        <option value="La Molina">La Molina</option>
+      </select>
+    </div>
+
+    <form id="encuesta">
+      <h3>Encuesta para clientes</h3>
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+
+      <label for="email">Correo Electrónico:</label>
+      <input type="email" id="email" name="email" placeholder="tu@email.com" required />
+
+      <label for="satisfaccion">¿Qué tan satisfecho(a) estás con nuestro servicio?</label>
+      <select id="satisfaccion" name="satisfaccion" required>
+        <option value="">Selecciona</option>
+        <option value="Muy satisfecho">Muy satisfecho</option>
+        <option value="Satisfecho">Satisfecho</option>
+        <option value="Neutral">Neutral</option>
+        <option value="Insatisfecho">Insatisfecho</option>
+        <option value="Muy insatisfecho">Muy insatisfecho</option>
+      </select>
+
+      <label for="comentarios">Comentarios adicionales:</label>
+      <textarea id="comentarios" name="comentarios" placeholder="Escribe aquí tus comentarios..."></textarea>
+
+      <button type="submit">Enviar encuesta</button>
+    </form>
+  </section>
+</main>
+
+<script>
+  // Función para mostrar secciones y ocultar las demás
+  function mostrarSeccion(id) {
+    const secciones = ['quienes', 'catalogo', 'delivery'];
+    secciones.forEach(sec => {
+      document.getElementById(sec).classList.add('hidden');
+    });
+    document.getElementById(id).classList.remove('hidden');
+  }
+
+  // Manejar envío del formulario (simulado)
+  const encuesta = document.getElementById('encuesta');
+  encuesta.addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Gracias por completar la encuesta, ' + document.getElementById('nombre').value + '!');
+    encuesta.reset();
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,176 @@
+  /* Estilos generales */
+  body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #ffe4f1;
+      /* rosa pastel claro */
+      color: #4a235a;
+      margin: 0;
+      padding: 0;
+  }
+
+  header {
+      background: #f8c6d8;
+      padding: 20px;
+      text-align: center;
+      font-size: 2em;
+      font-weight: bold;
+      color: #6a1b4d;
+  }
+
+  nav {
+      background: #f6a5c0;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      padding: 15px;
+      flex-wrap: wrap;
+  }
+
+  nav button {
+      background: #f9c6d9;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 1em;
+      cursor: pointer;
+      color: #6a1b4d;
+      transition: background 0.3s;
+  }
+
+  nav button:hover {
+      background: #ffb6c1;
+  }
+
+  main {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #ffe4f1;
+      border-radius: 12px;
+      box-shadow: 0 0 10px #f7c1d8;
+  }
+
+  /* Delivery - opciones de distritos */
+  #delivery-options {
+      margin-top: 20px;
+  }
+
+  #delivery-options select {
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #f6a5c0;
+      font-size: 1em;
+      color: #6a1b4d;
+      background: #fce8f1;
+      width: 100%;
+      max-width: 300px;
+  }
+
+  /* Encuesta */
+  form {
+      margin-top: 30px;
+      background: #f9c6d9;
+      padding: 15px;
+      border-radius: 10px;
+  }
+
+  form label {
+      display: block;
+      margin-top: 15px;
+      font-weight: 600;
+      color: #6a1b4d;
+  }
+
+  form input[type="text"],
+  form input[type="email"],
+  form select {
+      width: 100%;
+      max-width: 350px;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #f6a5c0;
+      margin-top: 6px;
+      background: #fff0f6;
+      color: #4a235a;
+  }
+
+  form textarea {
+      width: 100%;
+      max-width: 350px;
+      height: 80px;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #f6a5c0;
+      margin-top: 6px;
+      background: #fff0f6;
+      color: #4a235a;
+  }
+
+  form button {
+      margin-top: 20px;
+      background: #f36d99;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 8px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+  }
+
+  form button:hover {
+      background: #e64577;
+  }
+
+  /* Contenido oculto inicialmente */
+  .hidden {
+      display: none;
+  }
+
+  /* Links en botones WhatsApp y TikTok */
+  .social-link {
+      color: #6a1b4d;
+      text-decoration: none;
+      font-weight: 600;
+  }
+
+  /* Ajustes para móviles */
+  @media (max-width: 600px) {
+      header {
+          font-size: 1.5em;
+          padding: 15px;
+      }
+
+      nav {
+          gap: 10px;
+      }
+
+      nav button {
+          flex: 1 1 45%;
+          font-size: 0.9em;
+          padding: 10px;
+      }
+
+      main {
+          margin: 15px;
+          padding: 15px;
+      }
+
+      form input[type="text"],
+      form input[type="email"],
+      form select,
+      form textarea,
+      #delivery-options select {
+          max-width: 100%;
+      }
+  }
+
+  @media (max-width: 400px) {
+      nav button {
+          flex: 1 1 100%;
+      }
+
+      header {
+          font-size: 1.2em;
+      }
+  }
